@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Google Maps Semplice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Google Maps: Posizione Attuale & Coordinate</h1>
+
+<div id="controls">
+    <label>Latitudine:
+        <input type="text" id="lat-input" placeholder="es. 41.9028">
+    </label>
+    <label>Longitudine:
+        <input type="text" id="lng-input" placeholder="es. 12.4964">
+    </label>
+    <button id="go-btn">Vai a Coordinate</button>
+</div>
+
+<div id="map"></div>
+
+<script src="app.js"></script>
+<script async defer
+        src="https://maps.googleapis.com/maps/api/js?key=nondoagithublamiakey&callback=initMap">
+</script>
+</body>
+</html>
