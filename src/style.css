@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    background: #4285F4;
+    color: #fff;
+    margin: 0;
+    padding: 10px;
+}
+
+#controls {
+    margin: 15px;
+}
+
+#controls input {
+    width: 120px;
+    padding: 5px;
+    margin: 0 5px;
+}
+
+#go-btn {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+#map {
+    width: 100%;
+    height: 70vh;
+}
